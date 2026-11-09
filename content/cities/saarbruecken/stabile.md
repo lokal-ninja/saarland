@@ -1,5 +1,5 @@
 ---
 title: "Stabile"
 url: /saarbruecken/stabile/
-shop: Antiquitäten
+shop: Kunst
 ---

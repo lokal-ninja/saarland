@@ -1,6 +1,6 @@
 ---
 title: Wadgassen
 url: /wadgassen/
-latitude: 49.26
-longitude: 6.799
+latitude: 49.261
+longitude: 6.818
 ---
