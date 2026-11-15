@@ -1,5 +1,5 @@
 ---
-title: "La petite fougère"
+title: "La Petite Fougère"
 url: /grosbliederstroff/la-petite-fougere/
 shop: Blumen
 ---
