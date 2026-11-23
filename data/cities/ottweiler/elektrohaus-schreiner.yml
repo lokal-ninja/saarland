@@ -7,5 +7,6 @@ city: Ottweiler
 street: Schloßstraße
 housenumber: 5-7
 phone: +49 6824 2254
-opening_hours: Mo-Sa 08:30-12:00; Mo,Tu,Th,Fr 14:00-17:00; Su,PH off
+opening_hours: Mo 08:30-12:00; Tu 08:30-12:00,14:00-17:00; We 08:30-12:00; Th-Fr 08:30-12:00,14:00-17:00;
+    Sa 08:30-12:00
 website: http://www.elektrohaus-schreiner.de/

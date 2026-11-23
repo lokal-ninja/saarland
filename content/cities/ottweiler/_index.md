@@ -1,6 +1,6 @@
 ---
 title: Ottweiler
 url: /ottweiler/
-latitude: 49.403
-longitude: 7.161
+latitude: 49.404
+longitude: 7.162
 ---

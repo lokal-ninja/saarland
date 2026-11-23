@@ -1,11 +1,11 @@
 id: 7246072501
 type: node
-latitude: 49.24121
+latitude: 49.24122
 longitude: 7.01741
 postcode: "66123"
 city: Saarbrücken
 street: Scheidter Straße
 housenumber: "110"
 phone: ""
-opening_hours: Mo-Fr 10:00-13:00, Mo-Fr 14:00-18:00
+opening_hours: Mo-Fr 09:00-13:00,14:00-18:00; PH,Sa-Su closed || open "Und nach Terminvereinbarung"
 website: ""
