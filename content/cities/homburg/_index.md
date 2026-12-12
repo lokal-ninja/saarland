@@ -1,6 +1,6 @@
 ---
 title: Homburg
 url: /homburg/
-latitude: 49.322
-longitude: 7.341
+latitude: 49.32
+longitude: 7.339
 ---
