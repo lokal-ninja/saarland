@@ -1,5 +1,5 @@
 ---
 title: "Schreibwaren Trimpl"
-url: /homburg/schreibwaren-trimpl-duererstr/
+url: /homburg/schreibwaren-trimpl-duererstrasse/
 shop: Schreibwaren
 ---
